@@ -49,3 +49,5 @@ body.dark-mode a:hover { color: #d7bcff; }
 .interest-details summary { color: var(--accent); font-weight: 700; cursor: pointer; }
 .interest-details p { margin: 12px 0 0; }
 img, iframe { max-width: 100%; }
+
+.coming-soon-image { display: block; width: 580px; max-width: 100%; height: auto; border-radius: 8px; }
