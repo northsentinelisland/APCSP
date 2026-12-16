@@ -1,62 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Home</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Alex's Portfolio</title>
+  <link rel="icon" href="https://codehs.com/uploads/94ef45c6640284badebdc264d046fdce">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-  <link rel="stylesheet" href="style.css"> 
-  <link rel="icon" href="https://codehs.com/uploads/94ef45c6640284badebdc264d046fdce" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
-    <body>
-    
-
-
-    <nav class="bobnavbar navbar-inverse">
-      <div class="container-fluid">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand postactive highlight" href="index.html">🏠︎Home</a>
-          <a class="navbar-brand" href="bio.html">😑Bio</a>
-          <a class="navbar-brand" href="projects.html">📃Projects</a>
-
-        </div> 
-
-            </div>
-
-        <div class="collapse navbar-collapse" id="myNavbar">
-          <ul class="nav navbar-nav">
-            <li><a class="highlight-btn" href="projects.html">📃Projects</a></li>
-            <li><a class="highlight-btn" href="rounds.html">♟️Rounds of Games</a></li>
-            <li><a class="highlight-btn" href="https://granadahigh.livermoreschools.org/">🏫Class</a></li>
-            <li><a class="highlight-btn" href="other.html">🏝️Other</a></li>
-            
-          </ul>
-          <ul class="nav navbar-nav navbar-right">
-            <li><a href="#"><span class="glyphicon glyphicon-user"></span> Sign Up</a></li>
-            <li><a href="#"><span class="glyphicon glyphicon-log-in"></span> Login</a></li>
-          </ul>
-        </div>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="navbar navbar-inverse site-nav" aria-label="Main navigation">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#site-menu" aria-expanded="false" aria-controls="site-menu">
+          <span class="sr-only">Toggle navigation</span><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">Alex's Portfolio</a>
       </div>
-    </nav>
-
-        <div class="parallax">Welcome to the home page, Click Bio for more detailsa bout me or go click projects in the nav bar or dropdown on mobile, or just explore the website</div>
-        
-       <footer class="site-footer">
-    <div class="footer-container">
-        <div class="footer-column">
-            <h3>Created by Alex Choi</h3>
-            <p>2026</p>
-           <p><a href="https://granadahigh.livermoreschools.org/">Granada High School</a></p>
-           <a href="mailto:alex.cho1@lvjusd.org">Email me</a>
-        </div>
-
-     
-    </body>
+      <div class="collapse navbar-collapse" id="site-menu">
+        <ul class="nav navbar-nav navbar-right">
+          <li class="active"><a href="index.html" aria-current="page"><span aria-hidden="true">🏠</span> Home</a></li>
+          <li><a href="bio.html"><span aria-hidden="true">👤</span> Bio</a></li>
+          <li><a href="projects.html"><span aria-hidden="true">📄</span> Projects</a></li>
+          <li><a href="rounds.html"><span aria-hidden="true">♟</span> Rounds of Games</a></li>
+          <li><a href="other.html"><span aria-hidden="true">🏝</span> Other</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="hero parallax"><div class="container hero-content"><p class="eyebrow">Welcome to my website</p><h1>Hi, I'm Alex.</h1><p>Explore my projects, learn a little about me, or try out the games.</p><a class="action-link" href="projects.html">Explore projects →</a></div></section>
+    <section class="container section"><h2>Explore the site</h2><div class="card-grid"><a class="feature-card" href="bio.html"><h3>About me</h3><p>Get to know my interests and hobbies.</p></a><a class="feature-card" href="projects.html"><h3>My projects</h3><p>Try the games and projects I've made.</p></a><a class="feature-card" href="rounds.html"><h3>Rounds of Games</h3><p>Visit the game counter.</p></a></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Created by Alex Choi · 2026</p>
+      <p><a href="mailto:alex.cho1@lvjusd.org">✉ Email me</a> <span aria-hidden="true"> · </span> <a href="https://granadahigh.livermoreschools.org/">🏫 Granada High School</a></p>
+      <button class="theme-button" type="button" id="theme-toggle" aria-pressed="false">☾ Dark mode</button>
+    </div>
+  </footer>
+</body>
 </html>

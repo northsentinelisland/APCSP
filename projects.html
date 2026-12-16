@@ -1,94 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Projects</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Alex's Portfolio</title>
+  <link rel="icon" href="https://codehs.com/uploads/94ef45c6640284badebdc264d046fdce">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="https://codehs.com/uploads/94ef45c6640284badebdc264d046fdce" type="image/x-icon">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
-    <body>
-       
-    <nav class="bobnavbar navbar-inverse">
-      <div class="container-fluid">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand" href="index.html">🏠︎Home</a>
-          <a class="navbar-brand" href="bio.html">😑Bio</a>
-          <a class="navbar-brand postactive highlight" href="projects.html">📃Projects</a>
-          
-          
-        </div>
-        <div class="collapse navbar-collapse" id="myNavbar">
-          <ul class="nav navbar-nav">
-            <li><a class="highlight-btn" href="projects.html">📃Projects</a></li>
-            <li><a class="highlight-btn" href="rounds.html">♟️Rounds of Games</a></li>
-            <li><a class="highlight-btn" href="https://granadahigh.livermoreschools.org/">🏫Class</a></li>
-            <li><a class="highlight-btn" href="other.html">🏝️Other</a></li>
-
-          <ul class="nav navbar-nav navbar-right">
-            <li><a href="#"><span class="glyphicon glyphicon-user"></span> Sign Up</a></li>
-            <li><a href="#"><span class="glyphicon glyphicon-log-in"></span> Login</a></li>
-          </ul>
-        </div>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="navbar navbar-inverse site-nav" aria-label="Main navigation">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#site-menu" aria-expanded="false" aria-controls="site-menu">
+          <span class="sr-only">Toggle navigation</span><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">Alex's Portfolio</a>
       </div>
-    </nav>
-        
-        <div class="parallax">
-            <a class="navbar-brand" href="#project1">Project 1</a>
-           
-          <a class="navbar-brand" href="#project2">Project 2</a>
-          <a class="navbar-brand" href="#project3">Project 3</a>
-          <a class="navbar-brand" href="#project4">Project 4</a>
-          <a class="navbar-brand" href="#project5">Project 5</a>
-          </div>
-          
-        <h1>Project 1 choose your own adventure</h1>
-        <a id="project1" href="https://codehs.com/uploads/70519d908859080088d9b65e48416c3e">
-    <iframe src="https://pytogether.org/embed/eyJwaWQiOjI4MzcyLCJ0eXBlIjoic25pcHBldCJ9:1xTsw8:DmBtrHt54syAFpTcf8qpD8USDdC1JVtVgToM_jOAqwY" width="100%" height="500px" frameborder="0"></iframe>
-    </a>
-    <br>
-    <br>
-    <br>
-    <h1>Crypt</h1>
-        <a id="project2" href="https://codehs.com/uploads/70519d908859080088d9b65e48416c3e">
-    <iframe src="https://pytogether.org/embed/eyJwaWQiOjI2NTQyLCJ0eXBlIjoic25pcHBldCJ9:1xUYis:7W37gi5XXNNXiom1DKm8QhJ9qQUtyJsjguHabtmDHC4" width="100%" height="500px" frameborder="0"></iframe>
-     <br>
-    <br>
-    <br>
-    <h1>Racing</h1>
-<div id="project3">
-  <iframe
-    src="https://trinket.strivemath.org/embed/python/9a0c55e92ac5"
-    title="Turtle racing game"
-    style="width: 100%; height: 800px; border: 0;">
-  </iframe>
-</div>
-    <br>
-    <br>
-    <br>
-    <h1>Coming in the future</h1>
-        <a id="project4" href="https://codehs.com/uploads/70519d908859080088d9b65e48416c3e">
-    <img class="yt-logo" src="https://codehs.com/uploads/70519d908859080088d9b65e48416c3e" alt="Project 4 Image">
-        </a>
-    <br>
-    <br>
-    <br>
-    <h1>Coming in the future</h1>
-        <a id="project5" href="https://codehs.com/uploads/70519d908859080088d9b65e48416c3e">
-    <img class="yt-logo" src="https://codehs.com/uploads/70519d908859080088d9b65e48416c3e" alt="Project 5 Image">
-        </a>
-        <br>
-<button class="beautiful-button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-    Back to top
-</button>
-
-    </body>
+      <div class="collapse navbar-collapse" id="site-menu">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="index.html"><span aria-hidden="true">🏠</span> Home</a></li>
+          <li><a href="bio.html"><span aria-hidden="true">👤</span> Bio</a></li>
+          <li class="active"><a href="projects.html" aria-current="page"><span aria-hidden="true">📄</span> Projects</a></li>
+          <li><a href="rounds.html"><span aria-hidden="true">♟</span> Rounds of Games</a></li>
+          <li><a href="other.html"><span aria-hidden="true">🏝</span> Other</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="page-heading"><div class="container"><p class="eyebrow">Things I've made</p><h1>Projects</h1><p>Choose a project to jump to it.</p><nav class="project-nav" aria-label="Jump to project"><a href="#project1">Project 1</a><a href="#project2">Project 2</a><a href="#project3">Project 3</a><a href="#project4">Project 4</a><a href="#project5">Project 5</a></nav></div></section>
+    <div class="container section projects">
+      <section id="project1"><h2>Project 1: Choose Your Own Adventure</h2><p>Make choices and see where the story takes you.</p><iframe src="https://pytogether.org/embed/eyJwaWQiOjI4MzcyLCJ0eXBlIjoic25pcHBldCJ9:1xTsw8:DmBtrHt54syAFpTcf8qpD8USDdC1JVtVgToM_jOAqwY" title="Choose your own adventure project" loading="lazy"></iframe></section>
+      <section id="project2"><h2>Project 2: Crypt</h2><p>Explore the Crypt project.</p><iframe src="https://pytogether.org/embed/eyJwaWQiOjI2NTQyLCJ0eXBlIjoic25pcHBldCJ9:1xUYis:7W37gi5XXNNXiom1DKm8QhJ9qQUtyJsjguHabtmDHC4" title="Crypt project" loading="lazy"></iframe></section>
+      <section id="project3"><h2>Project 3: Racing</h2><p>Try the turtle racing game.</p><iframe class="racing-frame" src="https://trinket.strivemath.org/embed/python/9a0c55e92ac5" title="Turtle racing game" loading="lazy"></iframe></section>
+      <section id="project4"><h2>Project 4</h2><div class="placeholder">Future project coming soon</div><p>A new project will appear here in the future.</p></section>
+      <section id="project5"><h2>Project 5</h2><div class="placeholder">Future project coming soon</div><p>Another project will appear here in the future.</p></section>
+      <button class="action-button" type="button" id="back-to-top">↑ Back to top</button>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Created by Alex Choi · 2026</p>
+      <p><a href="mailto:alex.cho1@lvjusd.org">✉ Email me</a> <span aria-hidden="true"> · </span> <a href="https://granadahigh.livermoreschools.org/">🏫 Granada High School</a></p>
+      <button class="theme-button" type="button" id="theme-toggle" aria-pressed="false">☾ Dark mode</button>
+    </div>
+  </footer>
+</body>
 </html>

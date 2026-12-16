@@ -1,71 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Bio</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bio | Alex's Portfolio</title>
+  <link rel="icon" href="https://codehs.com/uploads/94ef45c6640284badebdc264d046fdce">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="https://codehs.com/uploads/94ef45c6640284badebdc264d046fdce" type="image/x-icon">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
-    <body>
-    
-
-  
-    <nav class="bobnavbar navbar-inverse">
-      <div class="container-fluid">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand" href="index.html">🏠︎Home</a>
-          <a class="navbar-brand postactive highlight" href="bio.html">😑Bio</a>
-          <a class="navbar-brand" href="projects.html">📃Projects</a>
-          
-          
-          
-        </div>
-        <div class="collapse navbar-collapse" id="myNavbar">
-          <ul class="nav navbar-nav">
-            <li><a class="highlight-btn" href="projects.html">📃Projects</a></li>
-            <li><a href="rounds.html">♟️Rounds of Games</a></li>
-            <li><a href="https://granadahigh.livermoreschools.org/">🏫Class</a></li>
-            <li><a href="other.html">🏝️Other</a></li>
-            
-          </ul>
-          <ul class="nav navbar-nav navbar-right">
-            <li><a href="#"><span class="glyphicon glyphicon-user"></span> Sign Up</a></li>
-            <li><a href="#"><span class="glyphicon glyphicon-log-in"></span> Login</a></li>
-          </ul>
-        </div>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="navbar navbar-inverse site-nav" aria-label="Main navigation">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#site-menu" aria-expanded="false" aria-controls="site-menu">
+          <span class="sr-only">Toggle navigation</span><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">Alex's Portfolio</a>
       </div>
-    </nav>
-    
-        <div class="parallax">My name is Alex Choi and I attend <a href="https://granadahigh.livermoreschools.org/" target="_blank">Granada High School</a> </div>
-        
-        <img class="yt-logo" src="https://codehs.com/uploads/18208c6365699c027ec7c1afed7019c3" alt="Websites I Like">
-
-        <br>
-        <p>Websites I visit a lot</p>
-        <a href="https://www.youtube.com/">YouTube</a> 
-        <br>
-        <a href="https://open.spotify.com/">Spotify</a> 
-        <br>
-       <a href="https://www.netflix.com/">Netflix</a>
-        
-        <p>  </p>
-        <p>I do tennis in my free time and in the Granada Tennis team</p>
-        <img class="yt-logo" src="https://codehs.com/uploads/ca13dbd6f5d23127b921dcbe3857ee52" alt="My Uploaded Image">
-        
-        <p>I also watch youtube in my free time</p>
-        <img class="yt-logo" src="https://codehs.com/uploads/91280d5455a2e5b92c192ff515bda3aa" alt="My Image">
-
-        <p>My interests is to study economics</p>
-        <img class="yt-logo" src="https://codehs.com/uploads/6d1d6743ad526e84cbb9754803741ebc">
-     
-    </body>
+      <div class="collapse navbar-collapse" id="site-menu">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="index.html"><span aria-hidden="true">🏠</span> Home</a></li>
+          <li class="active"><a href="bio.html" aria-current="page"><span aria-hidden="true">👤</span> Bio</a></li>
+          <li><a href="projects.html"><span aria-hidden="true">📄</span> Projects</a></li>
+          <li><a href="rounds.html"><span aria-hidden="true">♟</span> Rounds of Games</a></li>
+          <li><a href="other.html"><span aria-hidden="true">🏝</span> Other</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="page-heading"><div class="container"><p class="eyebrow">A little about me</p><h1>Bio</h1><p>My name is Alex Choi and I attend <a href="https://granadahigh.livermoreschools.org/">Granada High School</a>.</p></div></section>
+    <section class="container section"><h2>My interests</h2><div class="card-grid"><article class="feature-card"><img src="https://codehs.com/uploads/ca13dbd6f5d23127b921dcbe3857ee52" alt="Tennis"><h3>Tennis</h3><p>I play tennis in my free time and on the Granada tennis team.</p></article><article class="feature-card"><img src="https://codehs.com/uploads/91280d5455a2e5b92c192ff515bda3aa" alt="Watching videos"><h3>Videos and music</h3><p>I like watching <a href="https://www.youtube.com/">YouTube</a> and visiting <a href="https://open.spotify.com/">Spotify</a> and <a href="https://www.netflix.com/">Netflix</a>.</p></article><article class="feature-card"><img src="https://codehs.com/uploads/6d1d6743ad526e84cbb9754803741ebc" alt="Economics"><h3>Economics</h3><p>I'm interested in studying economics.</p></article></div><details class="interest-details"><summary>More about my interests</summary><p>I enjoy both the strategy of tennis and learning about how economies work.</p></details></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Created by Alex Choi · 2026</p>
+      <p><a href="mailto:alex.cho1@lvjusd.org">✉ Email me</a> <span aria-hidden="true"> · </span> <a href="https://granadahigh.livermoreschools.org/">🏫 Granada High School</a></p>
+      <button class="theme-button" type="button" id="theme-toggle" aria-pressed="false">☾ Dark mode</button>
+    </div>
+  </footer>
+</body>
 </html>

@@ -1,173 +1,51 @@
+:root { color-scheme: light; --bg: #f5f8ff; --surface: #fff; --text: #172341; --muted: #4c5c7c; --accent: #1857c9; --border: #d8e2f5; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+a { color: var(--accent); }
+a:hover, a:focus { color: #7038b5; }
+.skip-link { position: absolute; left: -9999px; z-index: 100; background: white; padding: 10px; }
+.skip-link:focus { left: 10px; top: 10px; }
+.site-nav { margin: 0; border: 0; border-radius: 0; background: #142a51; }
+.site-nav .navbar-brand { color: white; font-weight: 700; }
+.site-nav .navbar-nav > li > a { color: #e5efff; transition: background-color .2s, color .2s; }
+.site-nav .navbar-nav > li > a:hover, .site-nav .navbar-nav > li > a:focus { color: white; background: #315ca4; }
+.site-nav .navbar-nav > .active > a, .site-nav .navbar-nav > .active > a:hover { color: white; background: #2766d5; }
+.hero { display: flex; align-items: center; min-height: 500px; color: white; background: linear-gradient(90deg, rgba(9,25,58,.9), rgba(9,25,58,.4)), url("https://codehs.com/uploads/dc5823796a958ea96b11e4062a70f464") center / cover fixed; }
+.hero-content { width: 100%; padding-top: 70px; padding-bottom: 70px; }
+h1 { font-size: clamp(36px, 6vw, 60px); font-weight: 750; }
+h2 { font-weight: 700; }
+.hero p, .page-heading p { font-size: 19px; max-width: 680px; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: 13px !important; font-weight: 700; }
+.action-link, .action-button { display: inline-block; border: 0; border-radius: 8px; padding: 11px 20px; background: #1857c9; color: white; font-weight: 700; text-decoration: none; cursor: pointer; }
+.action-link:hover, .action-link:focus, .action-button:hover, .action-button:focus { color: white; background: #103e95; text-decoration: none; }
+.section { padding-top: 45px; padding-bottom: 60px; }
+.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; margin-top: 24px; }
+.feature-card, .counter-card { display: block; padding: 22px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); box-shadow: 0 5px 18px rgba(20,42,81,.06); }
+a.feature-card:hover, a.feature-card:focus { color: var(--text); text-decoration: none; transform: translateY(-4px); box-shadow: 0 10px 25px rgba(20,42,81,.16); }
+.feature-card { transition: transform .2s, box-shadow .2s; }
+.feature-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
+.page-heading { padding: 42px 0; background: var(--surface); border-bottom: 1px solid var(--border); }
+.page-heading h1 { margin-top: 8px; }
+.project-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.project-nav a { padding: 8px 13px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); font-weight: 600; }
+.project-nav a:hover { background: var(--accent); color: white; text-decoration: none; }
+.projects section { margin-bottom: 50px; scroll-margin-top: 20px; }
+.projects iframe { display: block; width: 100%; height: 500px; border: 1px solid var(--border); border-radius: 8px; background: white; }
+.projects .racing-frame { height: 800px; }
+.placeholder { display: grid; place-items: center; min-height: 200px; padding: 20px; border: 2px dashed var(--border); border-radius: 10px; background: var(--surface); color: var(--muted); text-align: center; }
+.secondary-button, .theme-button { padding: 9px 15px; border: 1px solid currentColor; border-radius: 8px; color: inherit; background: transparent; cursor: pointer; }
+.secondary-button:hover, .theme-button:hover { background: #496891; color: white; }
+.site-footer { padding: 30px 0; background: #142a51; color: white; }
+.site-footer a { color: #c6ddff; }
+.site-footer a:hover { color: white; }
+body.dark-mode { color-scheme: dark; --bg: #111b30; --surface: #1b2a44; --text: #f3f6ff; --muted: #bdcbe2; --accent: #9dc0ff; --border: #435875; }
+body.dark-mode a:hover { color: #d7bcff; }
+@media (max-width: 767px) { .hero { min-height: 420px; background-attachment: scroll; } .card-grid { grid-template-columns: 1fr; } .section { padding-top: 30px; padding-bottom: 40px; } .site-nav .navbar-collapse { border-color: #365078; } .projects iframe { height: 500px; } .projects .racing-frame { height: 650px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
 
-
-
-
-.bobnavbar{
-    background-color:#036ffc;
-    color:blue;
-}
-
-.parallax {
-  /* The image used */
-  background-image: url("https://codehs.com/uploads/dc5823796a958ea96b11e4062a70f464");
-
-  /* Set a specific height */
-  min-height: 500px;
-
-  /* Create the parallax scrolling effect */
-  background-attachment: fixed;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-.postactive{
-    color:white;
-    background-color:black;
-}
-
-/* Applies to screens 768px wide or smaller */
-@media screen and (max-width: 960px) {
-  body {
-    background-color: #27F58E;
-  }
-  
-.parallax {
-  /* The image used */
-  background-image: url("https://codehs.com/uploads/dc5823796a958ea96b11e4062a70f464");
-
-  /* Set a specific height */
-  min-height: 500px;
-
-  /* Create the parallax scrolling effect */
-  background-attachment: fixed;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-attachment:scroll;
-  }
-}
-
-nav li:hover{
-    background-color:green;
-    transform: scale(1.05);
-    transition: transform 0.5s ease; 
-}
-
-.highlight-btn:hover {
-  animation: blink-animation 5s infinite;
-}
-
-@keyframes blink-animation {
-  0% {
-    background-color: #ff3b3b;
-  }
-  50% {
-    background-color: #3b9dff;
-  }
-  75% {
-    background-color: #3bff5c;
-  }
-  
-  100% {
-    background-color: #ff3b3b;
-  }
-}
-
-.highlight{
-  animation: blinkanimation 5s infinite;
-}
-
-@keyframes blinkanimation {
-  0% {
-    background-color: #ff3b3b;
-  }
-  50% {
-    background-color:#036ffc;
-  }
-  75% {
-    background-color: #3bff5c;
-  }
-  
-  100% {
-    background-color: #ff3b3b;
-  }
-}
-
-.yt-logo {
-    width: 580px;
-    height: auto;
-    display: block;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-.beautiful-button {
-  position: relative;
-  display: inline-block;
-  background: linear-gradient(to bottom, #1b1c3f, #4a4e91);
- /* Gradient background */
-  color: white;
- /* White text color */
-  font-family: "Segoe UI", sans-serif;
- /* Stylish and legible font */
-  font-weight: bold;
-  font-size: 18px;
- /* Large font size */
-  border: none;
- /* No border */
-  border-radius: 30px;
- /* Rounded corners */
-  padding: 14px 28px;
- /* Large padding */
-  cursor: pointer;
- /* Cursor on hover */
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
- /* Subtle shadow */
-  animation: button-shimmer 2s infinite;
-  transition: all 0.3s ease-in-out;
- /* Smooth transition */
-}
-
-/* Hover animation */
-.beautiful-button:hover {
-  background: linear-gradient(to bottom, #2c2f63, #5b67b7);
-  animation: button-particles 1s ease-in-out infinite;
-  transform: translateY(-2px);
-}
-
-/* Click animation */
-.beautiful-button:active {
-  transform: scale(0.95);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-}
-
-/* Shimmer animation */
-@keyframes button-shimmer {
-  0% {
-    background-position: left top;
-  }
-
-  100% {
-    background-position: right bottom;
-  }
-}
-
-/* Particle animation */
-@keyframes button-particles {
-  0% {
-    background-position: left top;
-  }
-
-  100% {
-    background-position: right bottom;
-  }
-}
-
-.tester{
-    background-color:#00FFFF;
-    width:60%;
-    margin:auto;
-}
+/* Expandable interest card: a second feature alongside the theme switch. */
+.interest-details { margin-top: 24px; padding: 16px 20px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.interest-details summary { color: var(--accent); font-weight: 700; cursor: pointer; }
+.interest-details p { margin: 12px 0 0; }
+img, iframe { max-width: 100%; }
